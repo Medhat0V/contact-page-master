@@ -75,7 +75,7 @@ export default function MyForm() {
         alert(`Success! Your message was sent. ID: ${data.id}`);
         form.reset();
       } else {
-        alert("Error submitting the form. Please try again later.");
+        alert("Error submitting the form. Please try again.");
       }
     } catch (error) {
       console.log("Error sending data:", error);
@@ -157,7 +157,7 @@ export default function MyForm() {
                       <FormLabel className="text-white">Company Size</FormLabel>
                       <Select
                         onValueChange={field.onChange}
-                        defaultValue={field.value}
+                        value={field.value}
                       >
                         <FormControl>
                           <SelectTrigger className="w-full bg-white py-7 rounded-xl text-sm">
@@ -190,7 +190,7 @@ export default function MyForm() {
                       <FormLabel className="text-white">Subject</FormLabel>
                       <Select
                         onValueChange={field.onChange}
-                        defaultValue={field.value}
+                        value={field.value}
                       >
                         <FormControl>
                           <SelectTrigger className="w-50 md:w-full bg-white py-7 rounded-xl text-sm">
